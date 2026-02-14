@@ -1,0 +1,135 @@
+body {
+    background-color: rgb(0, 204, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 50px;
+
+}
+
+li a{
+    text-decoration: none;
+    font-size: 20px ;
+    color: black;
+    background-color:goldenrod;
+    border-radius: 15px;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.titre{
+    text-align: center;
+    text-decoration: underline ;
+}
+
+.container {
+    display: flex;
+    gap: 20%;
+    justify-content: center;
+    padding: 10px;
+}
+.container img{
+    border-radius: 15px;
+    height: 500px;
+    width: 40%;
+}
+
+.description{
+    font-size: 20px;
+    margin: 3%;
+    padding: 20px;
+
+}
+.item {
+    display: flex;
+    margin-bottom: 10px;
+}
+.max {
+    width: 200px;
+    background-color:white;
+    height: 20px;
+    border-radius: 15px;
+}
+.valeur1 {
+    width: 95%;
+    height: 20px;
+    background-color: chocolate;
+    border-radius: 15px;
+}
+
+.valeur2 {
+    width:60%;
+    height: 20px;
+    background-color: crimson;
+    border-radius: 15px;
+}
+
+.valeur3{
+    width: 70%;
+    height: 20px;
+    background-color: forestgreen;
+    border-radius: 15px;
+}
+
+.final {
+    display: flex;
+    gap: 50%;
+}
+.contact {
+    text-align: center;
+}
+
+.fin {
+    text-align: center;
+    font-size: 30px;
+    color: rgb(238, 142, 25);
+}
+header img {
+    border-radius: 20px;
+    box-shadow: 5px 2px 3px 2px;
+    color: orangered; 
+}
+li a:hover{
+    color:goldenrod;
+    background-color: rgb(20, 88, 85);
+}
+fieldset{
+    border-radius: 15px;
+    border: 1cap solid rgb(77, 14, 14) 2p;
+    padding: 10px;
+    
+}
+footer{
+    text-align: center;
+}
+input{
+    background-color: hotpink;
+}
+::placeholder{
+    color: black;
+    border-color: blueviolet;
+}
+textarea{
+    color: hotpink;
+    border-color: blueviolet;
+}
+.button1 {
+    background-color: darkgreen;
+    color: black;
+}
+.button2 {
+    background-color: red;
+    color: black;
+}
+
